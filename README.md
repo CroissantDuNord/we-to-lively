@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CroissantDuNord/we-to-lively/main/media/loog%20WEL.png?token=GHSAT0AAAAAAB6YTS6J5PF54NQ5HFQO46ZKZAU743A" width="128px" height="128px" alt="Logo">
+  <img src="https://raw.githubusercontent.com/CroissantDuNord/we-to-lively/refs/heads/main/media/loog%20WEL.png" width="128px" height="128px" alt="Logo">
 </p>
 <h1 align="center">Wallpaper Engine To Lively (WEL)</h1>
 <h4 align="center">Convert Wallpaper from Wallpaper Engine to Lively Wallpaper or to an .mp4 file</h4>
